@@ -2,18 +2,24 @@
   "cliente": "Bodes Amantes de Charutos",
   "chave": "bodes",
   "arroba": "@bodescharutos",
-  "atualizado": "2026-12-05 15:10",
+  "atualizado": "2026-12-05 15:51",
   "publicados": 44,
-  "fila": 0,
-  "adiante": 0,
+  "fila": 1,
+  "adiante": 1,
   "aprovados": 0,
-  "proximo": null,
+  "proximo": {
+    "id": "B45",
+    "quando": "2026-12-25 11:00",
+    "tipo": "foto",
+    "aprovado": false,
+    "futuro": true
+  },
   "atrasados": [],
   "problemas": [],
   "meta": {
     "ok": true,
     "username": "bodescharutos",
     "seguidores": 71,
-    "posts_no_ar": 45
+    "posts_no_ar": 46
   }
 }
